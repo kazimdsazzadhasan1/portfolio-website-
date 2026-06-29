@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Portfolio</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">JENA</div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>I'm <span class="highlight">Jenny</span>, <br>Product Designer</h1>
+                    <p id="heroBio">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+                    <div class="hero-badge">
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span id="heroRating">10 Years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img id="heroProfileImage" src="images/profile.jpg" alt="Profile">
+                <div class="image-blob"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>My Services</h2>
+            <div class="services-grid" id="servicesGrid">
+                <!-- Services loaded from API -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2>My Work Experience</h2>
+            <div class="timeline" id="timelineContainer">
+                <!-- Experience loaded from API -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Hire Me Section -->
+    <section class="why-hire" id="whyHire">
+        <div class="container">
+            <div class="hire-content">
+                <div class="hire-image">
+                    <img id="hireImage" src="images/why-hire.jpg" alt="Why Hire Me">
+                </div>
+                <div class="hire-text">
+                    <h2>Why <span class="highlight">Hire me</span>?</h2>
+                    <p id="hireDescription">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3 id="statProjects">450+</h3>
+                            <p>Projects Done</p>
+                        </div>
+                        <div class="stat">
+                            <h3 id="statClients">450+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Hire me</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="portfolio-header">
+                <h2>Lets have a look at <br>my <span class="highlight">Portfolio</span></h2>
+                <button class="btn btn-secondary" onclick="loadPortfolio()">View all</button>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Portfolio items loaded from API -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>Testimonials That Speak to My <span class="highlight">Results</span></h2>
+            <div class="testimonials-grid" id="testimonialsGrid">
+                <!-- Testimonials loaded from API -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/Projects Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <div class="blog-header">
+                <h2>From my blog post</h2>
+                <button class="btn btn-secondary" onclick="loadBlog()">View all</button>
+            </div>
+            <div class="blog-grid" id="blogGrid">
+                <!-- Blog posts loaded from API -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Have an Awsome Project Idea? <br><span class="highlight">Let's Discuss</span></h2>
+                <div class="cta-buttons">
+                    <a href="mailto:contact@example.com" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                    <a href="tel:+1234567890" class="btn btn-outline">
+                        <i class="fas fa-phone"></i> Call
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-comment"></i> Message
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Lets Connect there</h2>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" name="name" required>
+                    <input type="email" placeholder="Your Email" name="email" required>
+                    <input type="tel" placeholder="Your Phone" name="phone">
+                    <input type="text" placeholder="Subject" name="subject" required>
+                    <textarea placeholder="Your Message" name="message" rows="6" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p id="contactEmail">contact@example.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p id="contactPhone">+1 (234) 567-890</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Location</h3>
+                        <p id="contactLocation">New York, USA</p>
+                    </div>
+                    <div class="social-links" id="socialLinks">
+                        <!-- Social links loaded from API -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Designer Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
